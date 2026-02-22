@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Mini_Drawing_Engine.vcxproj" />
+  <Project Path="Mini_Drawing_Engine.vcxproj" Id="23a4c272-d8bd-448d-aa75-cbc0c2593239" />
 </Solution>

@@ -9,8 +9,8 @@ Rectangle::Rectangle() {
 	Diagonal = 0;
 }
 Rectangle::Rectangle(double w, double h){
-	double width = w;
-	double hight = h;
+	 width = w;
+	 hight = h;
 	calculateDiagonal();
 }
 double Rectangle::getWigth() {
@@ -45,10 +45,8 @@ void Rectangle::draw() {
 		for (int j = 0;j < width; j++) {
 			if (i == 0 || i == hight - 1 || j == 0 || j == width - 1) 
 				cout << "*";
-			else
-			
-				cout << " ";		
-			
+			else		
+				cout << " ";			
 		}
 		cout << endl;
 	}

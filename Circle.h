@@ -7,7 +7,10 @@ class Circle : public Drawable
 {
 public:
 
-	double radius; //by x نق2
+
+	~Circle();
+
+	double radius; // 3.14 x r*r
 	Circle(double r);
 
 	double area() override;

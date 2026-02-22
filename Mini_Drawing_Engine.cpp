@@ -3,6 +3,7 @@
 #include "Circle.h"
 #include "Rectangle.h"
 #include <vector>
+#include "Triangle.h"
 using namespace std;
 
 int main()
@@ -14,12 +15,11 @@ int main()
     //
     //cout << "Area: " << ptr->area() << endl;
     //
- 
-
     vector<Drawable*> shapes;
 
         shapes.push_back(new Circle(5));
         shapes.push_back(new Rectangle(10, 5));
+        shapes.push_back(new Triangle(5, 5));
 
         double totalArea = 0;
         for (Drawable* shape : shapes) {
@@ -29,9 +29,9 @@ int main()
             totalArea += a;
         }
 
-        cout << "Total Area: " << totalArea << endl << endl;
+        cout << "Total Area: " << totalArea << endl;
 
-        // Free memory
+         //Free memory
         for (Drawable* shape : shapes) {
             delete shape;
         }
